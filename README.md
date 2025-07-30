@@ -1,4 +1,4 @@
-# Syntaxe
+# Bazel
 
 ![electron version](https://img.shields.io/github/package-json/dependency-version/alex8088/LevelScript/dev/electron)
 ![electron vite version](https://img.shields.io/github/package-json/dependency-version/alex8088/LevelScript/dev/electron-vite)
